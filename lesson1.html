@@ -2,18 +2,33 @@
 <html lang="ar" dir="rtl">
 <head>
     <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>الدرس الأول: أوامر Git الأساسية</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <h2>الدرس الأول: أوامر Git الأساسية</h2>
-    <ul>
-        <li><code>git init</code>: إنشاء مستودع جديد</li>
-        <li><code>git status</code>: عرض حالة الملفات</li>
-        <li><code>git add .</code>: إضافة الملفات لمنطقة التجهيز</li>
-        <li><code>git commit -m "message"</code>: حفظ التغييرات</li>
-        <li><code>git push</code>: رفع التغييرات إلى GitHub</li>
-        <li><code>git pull</code>: سحب التحديثات من GitHub</li>
-    </ul>
-    <a href="index.html">العودة للرئيسية</a>
+    <header>
+        <h1>الدرس الأول</h1>
+        <p>أوامر Git الأساسية لإدارة النسخ</p>
+    </header>
+
+    <main>
+        <section class="lesson-card">
+            <h2>أهم أوامر Git اليومية</h2>
+            <ul class="cmd-list">
+                <li><code>git init</code> — إنشاء مستودع Git جديد داخل المجلد الحالي.</li>
+                <li><code>git status</code> — عرض حالة الملفات ومعرفة ما تم تعديله أو إضافته.</li>
+                <li><code>git add .</code> — إضافة جميع التغييرات إلى منطقة التجهيز (Staging Area).</li>
+                <li><code>git commit -m "message"</code> — حفظ التغييرات كنقطة مرجعية مع رسالة توضيحية.</li>
+                <li><code>git push origin main</code> — رفع الحفظات المحلية إلى المستودع البعيد على GitHub.</li>
+                <li><code>git pull origin main</code> — سحب أحدث التغييرات من المستودع البعيد ودمجها محلياً.</li>
+            </ul>
+            <a href="index.html" class="back-btn">العودة إلى الرئيسية</a>
+        </section>
+    </main>
+
+    <footer>
+        <p>إعداد الطالبة: رهف يوسف إسماعيل العمري</p>
+    </footer>
 </body>
 </html>

@@ -2,14 +2,39 @@
 <html lang="ar" dir="rtl">
 <head>
     <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>موقع تعليمي عن الحوسبة السحابية</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <h1>مرحباً بكم في الموقع التعليمي للحوسبة السحابية</h1>
-    <p>إعداد الطالبة: رهف يوسف إسماعيل العمري</p>
-    <ul>
-        <li><a href="lesson1.html">الدرس الأول: أوامر Git الأساسية</a></li>
-        <li><a href="lesson2.html">الدرس الثاني: عملية التعاون (Collaboration)</a></li>
-    </ul>
+    <header>
+        <h1>الموقع التعليمي للحوسبة السحابية</h1>
+        <p>إعداد الطالبة: رهف يوسف إسماعيل العمري</p>
+    </header>
+
+    <main>
+        <section class="intro-card">
+            <h2>مرحباً بكم</h2>
+            <p>يستعرض هذا الموقع أساسيات نظام التحكم في النسخ <strong>Git</strong> ومنصة <strong>GitHub</strong> ضمن مقرر الحوسبة السحابية، بأسلوب منظم وسهل القراءة.</p>
+        </section>
+
+        <section class="cards-grid">
+            <a href="lesson1.html" class="card">
+                <span class="badge">الدرس الأول</span>
+                <h3>أوامر Git الأساسية</h3>
+                <p>تعرّف على أهم الأوامر لإنشاء المستودعات، تتبع التغييرات، الحفظ، والرفع إلى GitHub.</p>
+            </a>
+
+            <a href="lesson2.html" class="card">
+                <span class="badge">الدرس الثاني</span>
+                <h3>عملية التعاون (Collaboration)</h3>
+                <p>خطوات دعوة أعضاء الفريق والعمل المشترك على نفس المشروع عبر GitHub.</p>
+            </a>
+        </section>
+    </main>
+
+    <footer>
+        <p>مشروع عملي لمقرر الحوسبة السحابية &copy; 2026</p>
+    </footer>
 </body>
 </html>
